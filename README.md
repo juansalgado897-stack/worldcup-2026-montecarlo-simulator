@@ -19,7 +19,70 @@
 ![Predict Spain vs Brazil — real 92-feature XGBoost output, tool trace expanded](workshop/screenshots/predict_match.png)
 
 > This is the result you should reproduce after running the workshop end-to-end: Spain 56.7% / Draw 25.5% / Brazil 17.8% with the `predict_match` tool trace expanded, showing `features_used: 92`.
+# World Cup 2026 Monte Carlo Simulator ⚽🏆
 
+Monte Carlo simulation engine for the FIFA World Cup 2026 built on top of Oracle's Soccer Analytics Agent.
+
+## Project Overview
+
+This project extends Oracle AI Developer Hub's Soccer Analytics workshop by implementing a complete FIFA World Cup 2026 simulation framework.
+
+Features include:
+
+- Group stage simulation
+- Round of 32 bracket generation
+- Round of 16, Quarterfinals, Semifinals and Final
+- Monte Carlo simulation (10,000 tournaments)
+- Champion probabilities
+- Advancement probabilities by round
+- Match predictions using a 92-feature ML model
+
+## Technologies
+
+- Python 3.12
+- Oracle AI Database
+- Oracle Vector Search
+- XGBoost
+- FastAPI
+- Monte Carlo Simulation
+
+## Sample Results
+
+### Champion Probabilities
+
+| Team | Probability |
+|------|-------------|
+| Spain | 14.9% |
+| France | 10.3% |
+| Argentina | 10.1% |
+| Netherlands | 8.1% |
+| Germany | 6.7% |
+
+### Mexico
+
+- Qualification to Round of 32: **98.8%**
+- Champion probability: **0.62%**
+
+## My Contributions
+
+Built on top of Oracle AI Developer Hub's Soccer Analytics workshop.
+
+Additional work by Juan Salgado:
+
+- FIFA World Cup 2026 custom groups
+- Knockout bracket implementation
+- Monte Carlo simulation engine
+- Tournament progression probabilities
+- Champion probability calculations
+
+## Repository
+
+Original Oracle workshop:
+
+https://github.com/oracle-devrel/oracle-ai-developer-hub
+
+Author: **Juan Salgado**
+M.S. Sport Management (Business Analytics) – University of New Haven
 ## What You Build
 
 By the end of the workshop, attendees have a working agent that:
